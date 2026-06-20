@@ -1,0 +1,11 @@
+Billing Policy
+
+Customers are billed monthly.
+
+Duplicate charges should be reported immediately.
+
+Billing disputes require verification.
+
+Refunds are reviewed by the billing team.
+
+Sensitive billing issues are escalated to a human representative.

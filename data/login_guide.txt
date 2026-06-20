@@ -1,0 +1,13 @@
+Login Guide
+
+If login fails:
+
+Check username and password.
+
+Reset password if forgotten.
+
+Clear browser cache.
+
+Try another browser.
+
+Wait 15 minutes if the account is temporarily locked.

@@ -1,0 +1,9 @@
+Subscription Management
+
+Users can upgrade plans.
+
+Users can downgrade plans.
+
+Subscriptions renew automatically.
+
+Cancellation takes effect at the end of the billing cycle.

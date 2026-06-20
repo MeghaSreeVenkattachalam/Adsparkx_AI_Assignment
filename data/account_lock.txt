@@ -1,0 +1,9 @@
+Account Lock
+
+Accounts lock after five failed login attempts.
+
+Users should wait fifteen minutes.
+
+Password reset can unlock the account.
+
+Persistent problems require support.
